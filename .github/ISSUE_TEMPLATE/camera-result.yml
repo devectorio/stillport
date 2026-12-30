@@ -1,0 +1,65 @@
+name: Lumix camera result
+description: Report a successful or unsuccessful Stillport import without sharing private files.
+title: "[Camera] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Do not include photos, screenshots, logs, serial numbers, Wi-Fi details, Bluetooth addresses or location data.
+        Follow the [one-photo test](https://github.com/devectorio/stillport/blob/main/docs/CAMERAS.md).
+  - type: input
+    id: camera
+    attributes:
+      label: Camera model and firmware
+      placeholder: "DC-ZS300, firmware 1.0 or unknown"
+    validations:
+      required: true
+  - type: input
+    id: software
+    attributes:
+      label: Android and Stillport versions
+      placeholder: "Android 16, Stillport 0.42"
+    validations:
+      required: true
+  - type: dropdown
+    id: workflow
+    attributes:
+      label: Which test did you run?
+      options:
+        - Bluetooth Auto Transfer on TZ300 or ZS300
+        - Manual Wi-Fi and Direct playback
+        - Check for missing photos in Playback
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: What happened?
+      options:
+        - One original saved with matching dimensions
+        - A file saved with different dimensions
+        - Bluetooth pairing did not finish
+        - Camera Wi-Fi never started
+        - Android could not join Wi-Fi
+        - Camera authorization failed
+        - Gallery or send queue did not open
+        - Download or verification failed
+        - Transfer stayed pending
+        - A duplicate appeared
+        - Other or unsure
+    validations:
+      required: true
+  - type: input
+    id: size
+    attributes:
+      label: Camera and phone dimensions if known
+      placeholder: "4864 × 3648 on both"
+  - type: dropdown
+    id: gps
+    attributes:
+      label: GPS tag in the saved JPEG
+      options:
+        - Not checked
+        - Present
+        - Estimated by Stillport
+        - Missing

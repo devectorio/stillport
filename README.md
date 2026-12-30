@@ -4,13 +4,19 @@
 
 **Full-size Lumix photos on your Android phone while you shoot.**
 
-[Pair your camera](#first-shoot) &nbsp; · &nbsp; [Build the app](#build) &nbsp; · &nbsp; [Field guide](docs/GUIDE.md) &nbsp; · &nbsp; [Privacy](PRIVACY.md)
+**[Download the Android APK · 0.42](https://github.com/devectorio/stillport/releases/download/v0.42/Stillport-0.42.apk)** &nbsp; · &nbsp; [Release notes and checksum](https://github.com/devectorio/stillport/releases/tag/v0.42)
+
+[Camera compatibility](docs/CAMERAS.md) &nbsp; · &nbsp; [Pair your camera](#first-shoot) &nbsp; · &nbsp; [Build](#build) &nbsp; · &nbsp; [Field guide](docs/GUIDE.md) &nbsp; · &nbsp; [Privacy](PRIVACY.md)
 
 Android 13+ &nbsp; / &nbsp; Native Java &nbsp; / &nbsp; 0.42 developer preview
 
 </div>
 
 Pair once. Keep the phone in your pocket. When your Lumix asks to send a photo, Stillport joins its local Wi-Fi and saves the full-size JPEG to **Pictures/Lumix**. A smaller rendition stays pending. There’s no Stillport account, server or subscription.
+
+**Trying it for the first time?** Open the APK on Android 13 or newer. Allow installation from your browser or Files only if needed, then turn that permission back off. Keep Play Protect enabled. If Android reports a signing conflict, stop before uninstalling. Existing pairing and import history are stored locally.
+
+**Which camera?** Start with [Auto Transfer](#first-shoot) on the TZ300 or ZS300. For other Lumix cameras, check the [one-photo manual Wi-Fi test](docs/CAMERAS.md#manual-wi-fi) first.
 
 ## Two ways to work with a Lumix
 
@@ -69,7 +75,14 @@ Read the [field guide](docs/GUIDE.md) for missing shots, manual restore, [memory
 
 ## Compatibility
 
-- **DC-TZ300** on Android 17 has delivered full 4864 × 3648 JPEGs over Auto Transfer in prior builds. Other models, including the ZS300, need separate testing. [0.42 verification and limits](RELEASE.md).
+| Camera | What to try in 0.42 |
+| --- | --- |
+| **DC-TZ300** | Auto Transfer and GPS. Prior builds saved 4864 × 3648 originals on Android 17. The latest burst fix awaits a hardware check. |
+| **DC-ZS300** | Pairing and Auto Transfer enabled. Still awaiting a physical test. |
+| **TZ99 / ZS99, TZ95 / ZS80, TZ200 / ZS200, GX9, G9, GH5 and others** | Experimental manual Wi-Fi import only. No Stillport hardware confirmation. |
+
+[Full camera list and test steps](docs/CAMERAS.md) · [Report a camera result](https://github.com/devectorio/stillport/issues/new?template=camera-result.yml) · [Verification and limits](RELEASE.md)
+
 - The camera controls when its network starts and stops. Android may ask to connect. A force-stop or a restricted reboot can require reopening the app. There is no remote wake. Images still on a powered-off camera have to wait.
 - Native Auto Transfer currently handles JPEGs. Keep the card until you verify your copies and backups. This is an independent project with no Panasonic or Google affiliation.
 
