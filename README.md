@@ -8,7 +8,7 @@
 
 [Camera compatibility](docs/CAMERAS.md) &nbsp; · &nbsp; [Pair your camera](#first-shoot) &nbsp; · &nbsp; [Build](#build) &nbsp; · &nbsp; [Field guide](docs/GUIDE.md) &nbsp; · &nbsp; [Privacy](PRIVACY.md)
 
-Android 13+ &nbsp; / &nbsp; Native Java &nbsp; / &nbsp; 0.42 developer preview
+Android 13+ &nbsp; / &nbsp; Native Java &nbsp; / &nbsp; 0.42 developer preview &nbsp; / &nbsp; [MIT License](LICENSE)
 
 </div>
 
@@ -99,3 +99,7 @@ bash build.sh
 The build produces `Stillport.apk` for Android 13 and newer. It creates a local development key on first build. Keep it private and reuse it for upgrades. A different signing key cannot update an existing installation. Uninstalling clears pairing and removal history.
 
 [Contribute](CONTRIBUTING.md) · [Run the camera simulator](docs/TESTING.md) · [Protocol observations](NATIVE-TRANSFER-RESEARCH.md)
+
+## License
+
+Stillport’s code and documentation are available under the [MIT License](LICENSE). Keep the copyright and permission notices with copies or substantial portions of the software. Panasonic retains the rights to the Image App screenshots linked above.
